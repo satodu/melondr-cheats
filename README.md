@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo/logo-512.png" width="160" alt="Logo melonDS Cheats">
+</p>
+
 # melonDS Cheats
 
 App Android para quem joga Nintendo DS com o **melonDS** e usa ROM com tradução (ou qualquer ROM cujo ID não bate com o banco de cheats).
