@@ -14,7 +14,7 @@ Este app lê o `cheats.xml` (banco no formato usado pelo melonDS Android), calcu
 
 ## Como usar
 
-1. Baixe o `cheats.xml` de um banco de cheats de NDS (não está incluído aqui). Exemplo: o banco de DeadSkullzJr no GBAtemp.
+1. Baixe o `cheats.xml` de um banco de cheats de NDS (não está incluído aqui). Banco usado como referência: [DeadSkullzJr's NDS(i) Cheat Databases](https://gbatemp.net/threads/deadskullzjrs-nds-i-cheat-databases.488711/), no GBAtemp.
 2. Abra o app e toque em **1. Escolher cheats.xml**.
 3. Toque em **2. Escolher ROM** e escolha o `.nds`.
 4. Confira a linha `CRC` e a lista de jogos que apareceu.
