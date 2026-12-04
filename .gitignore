@@ -1,0 +1,25 @@
+# Build e IDE
+build/
+.gradle/
+.idea/
+*.iml
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Config local do Android SDK
+local.properties
+
+# Dados de terceiros e ROMs: NÃO versionar
+/cheats/
+/teste/
+*.nds
+*.dat
+*.db
+*.evoCheats
+*.xml.bak
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#1E2A44"/>
+  <!-- tela de cima (DS) -->
+  <rect x="136" y="80" width="240" height="180" rx="22" fill="#E8EEF7"/>
+  <rect x="164" y="108" width="184" height="124" rx="8" fill="#3C5A8C"/>
+  <!-- tela de baixo (DS) -->
+  <rect x="136" y="272" width="240" height="160" rx="22" fill="#E8EEF7"/>
+  <rect x="164" y="300" width="184" height="104" rx="8" fill="#3C5A8C"/>
+  <!-- código/cheat: colchetes e check dourado -->
+  <text x="256" y="200" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="64" font-weight="bold" fill="#F4B942">&lt;/&gt;</text>
+  <path d="M190 350 L232 392 L326 318" fill="none" stroke="#F4B942" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
